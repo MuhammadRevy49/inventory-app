@@ -3,7 +3,7 @@
         <button id="menu-btn" class="text-slate-500 hover:text-slate-700 md:hidden focus:outline-none">
             <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
         </button>
-        <h2 class="text-base font-semibold text-slate-800 sidebar-text transition-opacity duration-300">Sistem Manajemen Inventory</h2>
+        <h2 class="text-base font-semibold text-slate-800 sidebar-text transition-opacity duration-300">Selamat Datang, <?= esc(session()->get('name') ?? '') ?></h2>
     </div>
     
     <div class="flex items-center space-x-3">
